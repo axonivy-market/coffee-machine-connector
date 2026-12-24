@@ -9,7 +9,7 @@
   </parent>
   <groupId>com.axonivy.connector.coffeemachine</groupId>
   <artifactId>coffee-machine-connector-test</artifactId>
-  <version>14.0.1-SNAPSHOT</version>
+  <version>14.0.1</version>
   <packaging>iar</packaging>
   <dependencies>
     <dependency>
