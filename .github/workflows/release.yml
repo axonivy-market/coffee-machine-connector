@@ -27,7 +27,9 @@ jobs:
       - name: Checkout release tag
         id: version
         run: |
-          TAG=$(git describe --tags --match 'v*' --abbrev=0)
+          # The release tag sits on a child of the triggering commit, so git describe cannot reach it
+          TAG=$(git tag --list 'v*' --contains "$GITHUB_SHA" --sort=-creatordate | head -n 1)
+          [ -n "$TAG" ] || { echo "No release tag found"; exit 1; }
           git checkout "$TAG"
           echo "version=${TAG#v}" >> "$GITHUB_OUTPUT"
 
