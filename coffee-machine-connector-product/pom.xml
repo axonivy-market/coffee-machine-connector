@@ -7,6 +7,7 @@
 
   <properties>
     <variables.yaml.file>../coffee-machine-connector/config/variables.yaml</variables.yaml.file>
+    <maven.deploy.skip>true</maven.deploy.skip>
   </properties>
 
   <build>

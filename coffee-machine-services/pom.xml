@@ -11,6 +11,9 @@
   <artifactId>coffee-machine-services</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <packaging>iar</packaging>
+  <properties>
+    <maven.deploy.skip>true</maven.deploy.skip>
+  </properties>
   <dependencies>
     <dependency>
       <groupId>com.axonivy.ivy.api</groupId>
